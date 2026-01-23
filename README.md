@@ -15,3 +15,4 @@ Step of doing this project:
 - Model Training 
   - ↓ Evaluation metrics
 - Predicted label
+Testing : https://bowtfidfgit-ckyncefdkhy4nktt7hiuho.streamlit.app/
